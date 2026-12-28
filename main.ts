@@ -1,0 +1,1 @@
+s=require('fs').readFileSync(0)+'';s&&console.log(s.replace(/\n$/,'').replace(/[^\n]+/g,l=>[...l].reverse().join``))
